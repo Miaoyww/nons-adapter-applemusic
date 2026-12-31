@@ -1,0 +1,17 @@
+{
+  "name": "@nons/adapter-applemusic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NonsPlayer Apple Music public catalog and preview adapter",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "nons-adapter build",
+    "validate": "nons-adapter validate dist/manifest.json --root dist",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "check:live": "node scripts/check-live.mjs"
+  },
+  "devDependencies": {
+    "@nonsplayer/music-adapter-sdk": "^1.0.0"
+  }
+}

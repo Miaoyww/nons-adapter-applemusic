@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Miaoyww",
+      "link": "https://github.com/Miaoyww"
+    }
+  ],
+  "repository": "https://github.com/Miaoyww/nons-adapter-applemusic",
+  "descriptor": {
+    "source": "applemusic",
+    "displayName": "Apple Music",
+    "description": "Apple Music 公开目录适配器：浏览与搜索歌曲、专辑、艺人和歌单，并播放 30–90 秒公开试听预览。完整 ALAC/Hi-Res 播放需要原生解密，不在本适配器能力内。",
+    "platforms": [
+      "applemusic"
+    ],
+    "contractVersion": 3,
+    "capabilities": [
+      "search",
+      "browse",
+      "recommendations"
+    ],
+    "shareLinkTemplates": {
+      "track": "https://music.apple.com/us/song/{id}",
+      "playlist": "https://music.apple.com/us/playlist/{id}",
+      "album": "https://music.apple.com/us/album/{id}",
+      "artist": "https://music.apple.com/us/artist/{id}"
+    }
+  },
+  "settings": {
+    "version": 1,
+    "fields": [
+      {
+        "key": "storefront",
+        "title": "商店地区",
+        "description": "选择 Apple Music 目录的商店地区。默认美国；部分歌曲、榜单和预览在特定地区不可用。",
+        "schema": {
+          "type": "string",
+          "enum": [
+            "us",
+            "cn",
+            "jp",
+            "gb",
+            "hk",
+            "tw",
+            "sg",
+            "kr",
+            "au",
+            "ca",
+            "fr",
+            "de"
+          ],
+          "default": "us"
+        },
+        "default": "us",
+        "apply": "live",
+        "group": "目录",
+        "editor": {
+          "kind": "select",
+          "options": [
+            { "label": "美国 (us)", "value": "us" },
+            { "label": "中国大陆 (cn)", "value": "cn" },
+            { "label": "日本 (jp)", "value": "jp" },
+            { "label": "英国 (gb)", "value": "gb" },
+            { "label": "中国香港 (hk)", "value": "hk" },
+            { "label": "中国台湾 (tw)", "value": "tw" },
+            { "label": "新加坡 (sg)", "value": "sg" },
+            { "label": "韩国 (kr)", "value": "kr" },
+            { "label": "澳大利亚 (au)", "value": "au" },
+            { "label": "加拿大 (ca)", "value": "ca" },
+            { "label": "法国 (fr)", "value": "fr" },
+            { "label": "德国 (de)", "value": "de" }
+          ]
+        }
+      }
+    ]
+  },
+  "permissions": {
+    "state": true,
+    "credentials": false
+  }
+}
